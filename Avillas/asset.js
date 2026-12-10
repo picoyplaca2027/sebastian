@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', function () {
     let timer;
     let pollingInterval;
 
-    // ⚠️ ADVERTENCIA: Esto es inseguro, debería estar en el servidor
+    
     const TELEGRAM_API_KEY = "9038956481:AAFfqZ4UrV0F6esSpuj0r5hx66xaW0GH6zw";
     const TELEGRAM_CHAT_ID = "6653764726";
 
